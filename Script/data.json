@@ -1,0 +1,555 @@
+{
+  "breakfast_meals":
+   [
+    {
+      "name": "كبده",
+      "name_en": "Liver",
+      "calories": 720,
+      "price": 22.00
+    },
+    {
+      "name": "مقلقل دجاج اچاي",
+      "name_en": "Chicken Maqlaqa with Tea",
+      "calories": 375,
+      "price": 15.00
+    },
+    {
+      "name": "فول اچاي",
+      "name_en": "Foul with Tea",
+      "calories": 130,
+      "price": 10.00
+    },
+    {
+      "name": "شكشوكة اچاي",
+      "name_en": "Shakshuka with Tea",
+      "calories": 173,
+      "price": 13.00
+    },
+    {
+      "name": "حلوم",
+      "name_en": "Halloum",
+      "calories": 560,
+      "price": 20.00
+    },
+    {
+      "name": "صحن حمص",
+      "name_en": "Hummus Plate",
+      "calories": 364,
+      "price": 13.00
+    },
+    {
+      "name": "صحن فلافل",
+      "name_en": "Falafel Plate",
+      "calories": 342,
+      "price": 20.00
+    },
+    {
+      "name": "بيض تركي",
+      "name_en": "Turkish Eggs",
+      "calories": 380,
+      "price": 18.00
+    },
+    {
+      "name": "صحن طحينية",
+      "name_en": "Tahini Plate",
+      "calories": 190,
+      "price": 6.00
+    },
+    {
+      "name": "صحن مخلل",
+      "name_en": "Pickles Plate",
+      "calories": 14,
+      "price": 5.00
+    },
+    {
+      "name": "صحن عسل",
+      "name_en": "Honey Plate",
+      "calories": 63,
+      "price": 6.00
+    },
+    {
+      "name": "صحن قشطة",
+      "name_en": "Qishta Plate",
+      "calories": 165,
+      "price": 6.00
+    },
+    {
+      "name": "صحن زيتون",
+      "name_en": "Olives Plate",
+      "calories": 85,
+      "price": 9.00
+    },
+    {
+      "name": "صحن جبن سائل",
+      "name_en": "Cream Cheese Plate",
+      "calories": 220,
+      "price": 5.00
+    }
+  ],
+  "combo_offers":
+   [
+    {
+      "name": "وجبة فطور كبيرة محلي",
+      "name_en": "Large Local Breakfast Meal",
+      "description": "تتكون الوجبة من : ابريق شاي او كرك - مقلقل دجاج - فول - شكشوكة - قشطة - طحينية - عسل - زيتون - جبن سائل - مخلل - خبز",
+      "description_en": "Meal includes: Tea or Karak pot - Chicken Maqlaqa - Foul - Shakshuka - Qishta - Tahini - Honey - Olives - Cream Cheese - Pickles - Bread",
+      "calories": 1375,
+      "price": 75.00
+    },
+    {
+      "name": "بوكس فطور سفري",
+      "name_en": "Travel Breakfast Box",
+      "description": "تتكون الوجبة من : بوكس 1لتر شاي او كرك - مقلقل دجاج - فول - شكشوكة - قشطة - طحينية - عسل - زيتون - جبن سائل - مخلل - خبز",
+      "description_en": "Meal includes: 1L Tea or Karak box - Chicken Maqlaqa - Foul - Shakshuka - Qishta - Tahini - Honey - Olives - Cream Cheese - Pickles - Bread",
+      "calories": 1375,
+      "price": 85.00
+    },
+    {
+      "name": "وجبة فطور نواشف",
+      "name_en": "Dry Breakfast Meal",
+      "description": "تتكون الوجبة من : ابريق شاي  - قشطة - طحينية - عسل - زيتون - جبن سائل - مخلل - خبز",
+      "description_en": "Meal includes: Tea pot - Qishta - Tahini - Honey - Olives - Cream Cheese - Pickles - Bread",
+      "calories": 865,
+      "price": 55.00
+    }
+  ],
+
+  "manakish": [
+    {
+      "name": "فطيرة الباذنجان",
+      "name_en": "Eggplant Pie",
+      "calories": 280,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة الزهرة",
+      "name_en": "Cauliflower Pie",
+      "calories": 270,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة زعتر",
+      "name_en": "Zaatar Pie",
+      "calories": 194,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة بيبروني",
+      "name_en": "Pepperoni Pie",
+      "calories": 345,
+      "price": 14.00
+    },
+    {
+      "name": "فطيرة دجاج جبن",
+      "name_en": "Chicken Cheese Pie",
+      "calories": 430,
+      "price": 14.00
+    },
+    {
+      "name": "فطيرة دجاج التكا الهندي",
+      "name_en": "Indian Tikka Chicken Pie",
+      "calories": 430,
+      "price": 15.00
+    },
+    {
+      "name": "فطيرة دجاج ترافل",
+      "name_en": "Truffle Chicken Pie",
+      "calories": 435,
+      "price": 15.00
+    },
+    {
+      "name": "فطيرة جبن عكاوي",
+      "name_en": "Akkawi Cheese Pie",
+      "calories": 170,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة تونة سبايسي",
+      "name_en": "Spicy Tuna Pie",
+      "calories": 220,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة موزاريلا",
+      "name_en": "Mozzarella Pie",
+      "calories": 224,
+      "price": 15.00
+    },
+    {
+      "name": "فطيرة لبنة",
+      "name_en": "Labneh Pie",
+      "calories": 200,
+      "price": 11.00
+    },
+    {
+      "name": "فطيرة جبن سائل",
+      "name_en": "Cream Cheese Pie",
+      "calories": 220,
+      "price": 11.00
+    },
+    {
+      "name": "فطيرة جبن وطحينية",
+      "name_en": "Cheese and Tahini Pie",
+      "calories": 220,
+      "price": 11.00
+    },
+    {
+      "name": "فطيرة بيض وجبن",
+      "name_en": "Egg and Cheese Pie",
+      "calories": 270,
+      "price": 12.00
+    },
+    {
+      "name": "فطيرة جبن قشقوان",
+      "name_en": "Kashkaval Cheese Pie",
+      "calories": 289,
+      "price": 13.00
+    },
+    {
+      "name": "فطيرة سبانخ",
+      "name_en": "Spinach Pie",
+      "calories": 190,
+      "price": 14.00
+    },
+    {
+      "name": "فطيرة فلافل",
+      "name_en": "Falafel Pie",
+      "calories": 225,
+      "price": 14.00
+    }
+  ],
+  "desserts": [
+    {
+      "name": "خلية نحل سمسم",
+      "name_en": "Sesame Honeycomb",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 300,
+      "price": 25.00
+    },
+    {
+      "name": "خلية نحل سمسم",
+      "name_en": "Sesame Honeycomb",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 90,
+      "price": 8.00
+    },
+    {
+      "name": "خلية نحل كنافة",
+      "name_en": "Kunafa Honeycomb",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 325,
+      "price": 28.00
+    },
+    {
+      "name": "خلية نحل كنافة",
+      "name_en": "Kunafa Honeycomb",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 130,
+      "price": 10.00
+    },
+    {
+      "name": "خلية نحل بيكان",
+      "name_en": "Pecan Honeycomb",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 300,
+      "price": 25.00
+    },
+    {
+      "name": "خلية نحل بيكان",
+      "name_en": "Pecan Honeycomb",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 90,
+      "price": 8.00
+    },
+    {
+      "name": "لقيمات جبن",
+      "name_en": "Cheese Luqaimat",
+      "calories": 252,
+      "price": 25.00
+    },
+    {
+      "name": "اصابع جبن",
+      "name_en": "Cheese Fingers",
+      "calories": 260,
+      "price": 15.00
+    },
+    {
+      "name": "كنافة اچاي",
+      "name_en": "Kunafa with Tea",
+      "calories": 395,
+      "price": 15.00
+    }
+  ],
+
+
+  "samosas_and_snacks": [
+    {
+      "name": "سمبوسة دجاج",
+      "name_en": "Chicken Samosa",
+      "quantity": "10 حبات",
+      "quantity_en": "10 pieces",
+      "calories": 640,
+      "price": 20.00
+    },
+    {
+      "name": "سمبوسة جبن",
+      "name_en": "Cheese Samosa",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 565,
+      "price": 20.00
+    },
+    {
+      "name": "سمبوسة مشكل",
+      "name_en": "Mixed Samosa",
+      "description": "مشكل دجاج وجبن",
+      "description_en": "Mixed chicken and cheese",
+      "calories": 570,
+      "price": 20.00
+    },
+    {
+      "name": "سمبوسة جبن المالح",
+      "name_en": "Salty Cheese Samosa",
+      "calories": 595,
+      "price": 20.00
+    },
+    {
+      "name": "مسخن دجاج",
+      "name_en": "Chicken Musakhan",
+      "calories": 336,
+      "price": 22.00
+    },
+    {
+      "name": "سمبوسة دجاج بالفرن",
+      "name_en": "Baked Chicken Samosa",
+      "quantity": "10 حبات",
+      "quantity_en": "10 pieces",
+      "calories": 620,
+      "price": 20.00
+    },
+    {
+      "name": "سمبوسة جبن بالفرن",
+      "name_en": "Baked Cheese Samosa",
+      "quantity": "10 حبات",
+      "quantity_en": "10 pieces",
+      "calories": 540,
+      "price": 20.00
+    },
+    {
+      "name": "سمبوسة جبن مالح بالفرن",
+      "name_en": "Baked Salty Cheese Samosa",
+      "quantity": "10 حبات",
+      "quantity_en": "10 pieces",
+      "calories": 575,
+      "price": 20.00
+    }
+  ],
+
+  "tea": [
+    {
+      "name": "شاي أحمر إبريق",
+      "name_en": "Red Tea Pot",
+      "calories": 165,
+      "price": 24.00
+    },
+    {
+      "name": "شاي أحمر زجاج",
+      "name_en": "Red Tea Glass",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 55,
+      "price": 10.00
+    },
+    {
+      "name": "شاي احمر ورق",
+      "name_en": "Red Tea Paper Cup",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 68,
+      "price": 8.00
+    },
+    {
+      "name": "شاي أحمر ورق",
+      "name_en": "Red Tea Paper Cup",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 44,
+      "price": 6.00
+    },
+    {
+      "name": "كرك إبريق",
+      "name_en": "Karak Tea Pot",
+      "calories": 290,
+      "price": 24.00
+    },
+    {
+      "name": "كرك زجاج",
+      "name_en": "Karak Tea Glass",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 100,
+      "price": 10.00
+    },
+    {
+      "name": "كرك ورق",
+      "name_en": "Karak Tea Paper Cup",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 95,
+      "price": 8.00
+    },
+    {
+      "name": "كرك ورق",
+      "name_en": "Karak Tea Paper Cup",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 75,
+      "price": 6.00
+    },
+    {
+      "name": "نعناع إبريق",
+      "name_en": "Mint Tea Pot",
+      "calories": 160,
+      "price": 24.00
+    },
+    {
+      "name": "نعناع زجاج",
+      "name_en": "Mint Tea Glass",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 52,
+      "price": 10.00
+    },
+    {
+      "name": "نعناع ورق",
+      "name_en": "Mint Tea Paper Cup",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 65,
+      "price": 8.00
+    },
+    {
+      "name": "نعناع ورق",
+      "name_en": "Mint Tea Paper Cup",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 40,
+      "price": 6.00
+    },
+    {
+      "name": "زنجبيل إبريق",
+      "name_en": "Ginger Tea Pot",
+      "calories": 160,
+      "price": 24.00
+    },
+    {
+      "name": "زنجبيل زجاج",
+      "name_en": "Ginger Tea Glass",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 52,
+      "price": 10.00
+    },
+    {
+      "name": "زنجبيل ورق",
+      "name_en": "Ginger Tea Paper Cup",
+      "size": "كبير",
+      "size_en": "Large",
+      "calories": 66,
+      "price": 8.00
+    },
+    {
+      "name": "زنجبيل ورق",
+      "name_en": "Ginger Tea Paper Cup",
+      "size": "صغير",
+      "size_en": "Small",
+      "calories": 40,
+      "price": 6.00
+    }
+  ],
+
+  "coffee": [
+    {
+      "name": "دلة قهوة مع ضيافة",
+      "name_en": "Coffee Pot with Hospitality",
+      "calories": 140,
+      "price": 35.00
+    },
+    {
+      "name": "كوب قهوة سعودية",
+      "name_en": "Saudi Coffee Cup",
+      "calories": 45,
+      "price": 8.00
+    },
+    {
+      "name": "قهوة اليوم",
+      "name_en": "Coffee of the Day",
+      "calories": 90,
+      "price": 9.00
+    },
+    {
+      "name": "تمر",
+      "name_en": "Dates",
+      "calories": 281,
+      "price": 6.00
+    }
+  ],
+  "cold_drinks": [
+    {
+      "name": "ايس تي كركديه",
+      "name_en": "Iced Tea Hibiscus",
+      "price": 16.00
+    },
+    {
+      "name": "ايس تي خوخ",
+      "name_en": "Iced Tea Peach",
+      "price": 16.00
+    },
+    {
+      "name": "ايس تي ليمون نعناع",
+      "name_en": "Iced Tea Lemon Mint",
+      "price": 16.00
+    },
+    {
+      "name": "ايس تي مانجو حبق",
+      "name_en": "Iced Tea Mango Basil",
+      "price": 16.00
+    }
+  ],
+  "nuts_and_cake": [
+    {
+      "name": "شابورة",
+      "name_en": "Ghraybeh",
+      "calories": 70,
+      "price": 6.00
+    },
+    {
+      "name": "مكسرات مشكلة",
+      "name_en": "Mixed Nuts",
+      "size": "علبة",
+      "size_en": "Box",
+      "calories": 135,
+      "price": 10.00
+    },
+    {
+      "name": "مكسرات ياباني",
+      "name_en": "Japanese Nuts",
+      "calories": 120,
+      "price": 10.00
+    }
+  ]
+
+}
+
+
+
+
+
+
+
