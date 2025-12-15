@@ -71,3 +71,81 @@
     color: rgba(255, 255, 255, 0.5);
     font-size: 0.9rem;
 }
+
+/* QR Code Section */
+.footer-qr {
+    text-align: center;
+}
+
+.footer-qr h4 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+#qrcode {
+    display: inline-block;
+    padding: 10px;
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#qrcode img {
+    display: block;
+}
+
+.qr-url-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 15px;
+    border-radius: 8px;
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+.qr-url {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 180px;
+}
+
+.copy-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.copy-btn svg {
+    width: 20px;
+    height: 20px;
+    fill: rgba(255, 255, 255, 0.7);
+}
+
+.copy-btn:hover svg {
+    fill: var(--secondary-color);
+}
+
+.copy-feedback {
+    display: block;
+    margin-top: 10px;
+    color: var(--accent-color);
+    font-size: 0.85rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.copy-feedback.show {
+    opacity: 1;
+}

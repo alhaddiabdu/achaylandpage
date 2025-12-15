@@ -103,6 +103,9 @@
 
 .menu-info {
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 120px;
 }
 
 .menu-info h4 {
@@ -117,6 +120,10 @@
     margin-bottom: 15px;
 }
 
+.item-details {
+    flex-grow: 1;
+}
+
 .price {
     display: inline-block;
     font-size: 1.1rem;
@@ -125,4 +132,19 @@
     background: rgba(46, 139, 87, 0.1);
     padding: 5px 15px;
     border-radius: 20px;
+    align-self: flex-start;
+}
+
+/* Fade in animation for menu content */
+.fade-in {
+    animation: fadeIn 0.4s ease;
+}
+
+/* Text-only cards (no image) */
+.menu-item:not(:has(.menu-image)) {
+    border-right: 4px solid var(--secondary-color);
+}
+
+.menu-item:not(:has(.menu-image)) .menu-info {
+    min-height: 100px;
 }
