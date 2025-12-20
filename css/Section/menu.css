@@ -148,3 +148,35 @@
 .menu-item:not(:has(.menu-image)) .menu-info {
     min-height: 100px;
 }
+
+/* Mobile horizontal scroll for menu tabs */
+@media (max-width: 768px) {
+    .menu-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 15px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+    }
+
+    .menu-tabs::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .menu-tabs::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+    }
+
+    .menu-tabs::-webkit-scrollbar-thumb {
+        background: var(--secondary-color);
+        border-radius: 10px;
+    }
+
+    .menu-tab {
+        flex-shrink: 0;
+        padding: 12px 20px;
+        font-size: 0.95rem;
+    }
+}
