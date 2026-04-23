@@ -48,7 +48,9 @@ const categoryOrder = [
     'nuts_and_cake'
 ];
 
-let menuData = {
+let menuData = 
+
+{
   "breakfast_meals":
    [
     {
@@ -63,37 +65,31 @@ let menuData = {
       "name_en": "Chicken Maqlaqa with Tea",
       "calories": 375,
       "price": 15.00,
-       "image": "assets/menu/check1.jpg"
+       "image": "assets/menu/mogalgal.png"
          },
     {
       "name": "فول اچاي",
       "name_en": "Foul with Tea",
       "calories": 130,
       "price": 10.00,
-        "image": "assets/menu/halom.jpg"
+        "image": "assets/menu/phol.jpg"
     },
     {
       "name": "شكشوكة اچاي",
       "name_en": "Shakshuka with Tea",
       "calories": 173,
       "price": 13.00,
-        "image": "assets/menu/phol.jpg"
+        "image": "assets/menu/shahok.jpg"
     },
     {
       "name": "حلوم",
       "name_en": "Halloum",
       "calories": 560,
       "price": 20.00,
-        "image": "assets/menu/shahok.jpg"
+      
+        "image": "assets/menu/halom.jpg"
+        
     },
-    // {
-    //   "name": "صحن حمص",
-    //   "name_en": "Hummus Plate",
-    //   "calories": 364,
-    //   "price": 13.00,
-    //      "image": "assets/menu/homos.jpg"
-     
-    // },
     {
       "name": "صحن فلافل",
       "name_en": "Falafel Plate",
@@ -625,8 +621,6 @@ let menuData = {
       ,"image": "assets/menu/Dates.png"
     }
   ],
-
-
   "cold_drinks": [
     {
       "name": "ايس تي كركديه",
